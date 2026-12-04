@@ -38,40 +38,8 @@ public class TestController {
     public ResponseEntity<String> rename(@RequestParam String shoeId){
         return ResponseEntity.ok("this is the information of shoeId:" +shoeId);
     }
-
     /**
-     * 
-     * 
-     * asdsadasd
-     * asd
-     * asda
-     * sd
-     * /**
-     *      *
-     *      *
-     *      * asdsadasd
-     *      * asd
-     *      * asda
-     *      * sd
-     *      *
-     *      */
+     * test commit link to a task
+     */
 
-
-    /**
-     *
-     *
-     * asdsadasd
-     * asd
-     * asda
-     * sd
-     *
-     */ /**
-     *      *
-     *      *
-     *      * asdsadasd
-     *      * asd
-     *      * asda
-     *      * sd
-     *      *
-     *      */
 }
